@@ -15,6 +15,7 @@ import com.google.firebase.database.FirebaseDatabase;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+// Post screen: writes a new item with push() and setValue()
 public class PostItemActivity extends AppCompatActivity {
 
     private EditText etItemName, etLocation, etContact;
