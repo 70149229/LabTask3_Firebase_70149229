@@ -21,6 +21,7 @@ import com.google.firebase.database.ValueEventListener;
 import java.util.ArrayList;
 import java.util.Collections;
 
+// Live board: reads LostFound with addValueEventListener
 public class MainActivity extends AppCompatActivity {
 
     private RecyclerView recyclerView;
@@ -99,4 +100,3 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 }
-
